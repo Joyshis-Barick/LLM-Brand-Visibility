@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <!-- GV Icon -->
+  <rect x="0" y="4" width="32" height="32" rx="8" fill="url(#logoGrad)"/>
+  <text x="7" y="28" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="18" fill="white">GV</text>
+  <!-- Text -->
+  <text x="40" y="19" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="16" fill="#0A1628">Grand Vitara</text>
+  <text x="40" y="33" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="11" fill="#64748B">SPECS</text>
+</svg>
