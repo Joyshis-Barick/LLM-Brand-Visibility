@@ -19,7 +19,6 @@ import OwnershipSection from '@/components/sections/OwnershipSection';
 import ComparisonHub from '@/components/sections/ComparisonHub';
 import FAQSection from '@/components/sections/FAQSection';
 import PeopleAlsoAsk from '@/components/sections/PeopleAlsoAsk';
-import InternalLinkHub from '@/components/sections/InternalLinkHub';
 import BookingDealerSection from '@/components/sections/BookingDealerSection';
 
 export default function Home() {
@@ -104,9 +103,6 @@ export default function Home() {
 
         {/* Google PAA panels */}
         <PeopleAlsoAsk />
-
-        {/* Anchor link navigation directories */}
-        <InternalLinkHub />
       </main>
     </>
   );
