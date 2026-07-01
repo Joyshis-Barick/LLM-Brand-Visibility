@@ -73,36 +73,6 @@ export default function HeroSection() {
                 View All Variants
               </a>
             </div>
-
-            {/* Colour Selector with LLM-readable labels */}
-            <div className="pt-4 space-y-2" aria-label="Grand Vitara available colours">
-              <p className="text-xs text-gray-400 font-semibold uppercase tracking-wider">
-                Available in 6 colours
-              </p>
-              <div className="flex gap-3 flex-wrap">
-                {[
-                  { name: "Nexa Blue",        hex: "#1B3A6B" },
-                  { name: "Grandeur Grey",    hex: "#6B7280" },
-                  { name: "Arctic White",     hex: "#F0F0EC" },
-                  { name: "Opulent Red",      hex: "#8B1A1A" },
-                  { name: "Splendid Silver",  hex: "#C0C0C0" },
-                  { name: "Earthen Brown",    hex: "#6B4423" },
-                ].map((colour) => (
-                  <button
-                    key={colour.name}
-                    aria-label={`${colour.name} — Grand Vitara colour option`}
-                    title={colour.name}
-                    className="w-7 h-7 rounded-full border-2 border-white/20 hover:border-blue-400 
-                               hover:scale-110 transition-all cursor-pointer focus:outline-none 
-                               focus:ring-2 focus:ring-blue-400"
-                    style={{ backgroundColor: colour.hex }}
-                  />
-                ))}
-              </div>
-              <p className="text-xs text-gray-500">
-                Nexa Blue · Grandeur Grey · Arctic White · Opulent Red · Splendid Silver · Earthen Brown
-              </p>
-            </div>
           </div>
 
           {/* Hero Right Content */}

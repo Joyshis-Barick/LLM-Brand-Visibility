@@ -8,6 +8,7 @@ import HeroSection from '@/components/sections/HeroSection';
 import ExecutiveSummary from '@/components/sections/ExecutiveSummary';
 import QuickFacts from '@/components/sections/QuickFacts';
 import PowertrainStory from '@/components/sections/PowertrainStory';
+import YourVitara from '@/components/sections/YourVitara';
 import SpecificationsSection from '@/components/sections/SpecificationsSection';
 import QuestionAnswerSection from '@/components/sections/QuestionAnswerSection';
 import VariantExplorer from '@/components/sections/VariantExplorer';
@@ -67,6 +68,9 @@ export default function Home() {
 
         {/* Powertrain Storytelling Section */}
         <PowertrainStory />
+
+        {/* Your Vitara Color Configurator Section */}
+        <YourVitara />
 
         {/* Tabbed Tech Specifications */}
         <SpecificationsSection />
