@@ -39,6 +39,13 @@ export interface ReviewData {
     neutral: number;
     negative: number;
   };
+  ratingCounts: {
+    5: number;
+    4: number;
+    3: number;
+    2: number;
+    1: number;
+  };
   pros: ProsConsItem[];
   cons: ProsConsItem[];
   expertVerdict: ExpertVerdict;
@@ -76,6 +83,13 @@ export const reviewData: ReviewData = {
     neutral: 18,
     negative: 10,
   },
+  ratingCounts: {
+    5: 1211,
+    4: 900,
+    3: 400,
+    2: 200,
+    1: 136
+  },
   pros: [
     { title: 'Exceptional Fuel Efficiency', description: 'Strong hybrid delivers up to 27.97 kmpl ARAI, which translates to over 20-22 kmpl in actual city driving.' },
     { title: 'Excellent Ride & Stability', description: 'The chassis and suspension absorb potholes effortlessly while maintaining solid composed posture on expressways.' },
@@ -110,6 +124,7 @@ export const reviewData: ReviewData = {
     overallVerdict: 'A highly credible, robust SUV that prioritizes what Indian buyers love most: fuel efficiency, high ground clearance, premium comfort features, and trouble-free Maruti ownership.',
   },
   userReviews: [
+    // 5-Star Reviews
     {
       name: 'Amit Sharma',
       location: 'New Delhi',
@@ -131,6 +146,48 @@ export const reviewData: ReviewData = {
       comment: 'Loves the AWD traction control during heavy rainfall hill climbs. The vehicle feels planted at all times. High ground clearance (210mm) is a lifesaver on broken village roads. Seat comfort is excellent for long road trips.',
     },
     {
+      name: 'Rajesh Patel',
+      location: 'Ahmedabad, Gujarat',
+      variant: 'Alpha+ Strong Hybrid',
+      rating: 5,
+      type: 'positive',
+      date: 'June 10, 2026',
+      title: 'Superb refinement and luxury feel',
+      comment: 'The noise insulation is top-notch, and the electric drive makes it feel like an expensive luxury car. Highly recommend the panoramic sunroof model.',
+    },
+    // 4-Star Reviews
+    {
+      name: 'Sanjay Krishnan',
+      location: 'Chennai, TN',
+      variant: 'Zeta MT (Mild Hybrid)',
+      rating: 4,
+      type: 'positive',
+      date: 'March 15, 2026',
+      title: 'Great value and solid build quality',
+      comment: 'Excellent family SUV. Average mileage is around 16 kmpl in city and 19 kmpl on highways. Cabin space is good, and 6 airbags standard give absolute peace of mind.',
+    },
+    {
+      name: 'Meera Deshmukh',
+      location: 'Mumbai, Maharashtra',
+      variant: 'Delta AT (Mild Hybrid)',
+      rating: 4,
+      type: 'positive',
+      date: 'May 02, 2026',
+      title: 'Smooth automatic, very comfortable commuter',
+      comment: 'The torque converter automatic is extremely smooth in city traffic. Shift quality is seamless. Only wish the engine had a bit more punch on open highways during full loads.',
+    },
+    {
+      name: 'Anil Mehta',
+      location: 'Pune, Maharashtra',
+      variant: 'Alpha MT (Mild Hybrid)',
+      rating: 4,
+      type: 'positive',
+      date: 'June 20, 2026',
+      title: 'Very comfortable ride quality and features',
+      comment: 'Suspension setup is perfect for Indian roads. The car glides over potholes easily. Backseat space is comfortable, and NEXA features are highly user-friendly.',
+    },
+    // 3-Star Reviews
+    {
       name: 'Rohan Goel',
       location: 'Jaipur, Rajasthan',
       variant: 'Zeta CNG Manual',
@@ -149,6 +206,78 @@ export const reviewData: ReviewData = {
       date: 'June 18, 2026',
       title: 'Sluggish pickup and occasional infotainment lag',
       comment: 'Acceleration is very linear and slow — don\'t expect quick overtaking responses. The 6-speed gearbox is smooth but holds gears long on inclines. The 7-inch SmartPlay screen also shows occasional lags during wireless connection startups.',
+    },
+    {
+      name: 'Kunal Sen',
+      location: 'Kolkata, WB',
+      variant: 'Sigma MT (Mild Hybrid)',
+      rating: 3,
+      type: 'negative',
+      date: 'April 22, 2026',
+      title: 'Decent base model but missing basic features',
+      comment: 'It is a good entry-level mid-size SUV with all safety features standard. However, the engine feels lethargic when fully loaded, and you have to spend a lot on aftermarket accessories.',
+    },
+    // 2-Star Reviews
+    {
+      name: 'Harish Verma',
+      location: 'Bengaluru, Karnataka',
+      variant: 'Delta MT (Mild Hybrid)',
+      rating: 2,
+      type: 'negative',
+      date: 'February 10, 2026',
+      title: 'Underpowered engine and disappointing cabin plastics',
+      comment: 'The 1.5L mild hybrid engine feels very sluggish on highways. Overtaking requires careful planning and downshifting. The plastic quality on the lower dashboard and door trims feels hard and cheap for a car at this price point.',
+    },
+    {
+      name: 'Sunita Rao',
+      location: 'Hyderabad, Telangana',
+      variant: 'Alpha+ Strong Hybrid',
+      rating: 2,
+      type: 'negative',
+      date: 'May 14, 2026',
+      title: 'Sunroof shade is too thin for hot summers',
+      comment: 'The panoramic sunroof is huge, but the shade cover is a thin fabric. In Hyderabad summers, the cabin gets extremely hot because heat passes right through it. AC has to work extra hard to cool the car.',
+    },
+    {
+      name: 'Aditya Joshi',
+      location: 'Lucknow, UP',
+      variant: 'Zeta+ Strong Hybrid',
+      rating: 2,
+      type: 'negative',
+      date: 'March 29, 2026',
+      title: 'Boot space is too small for airport runs',
+      comment: 'The battery placement in the strong hybrid occupies the under-boot area, reducing boot space significantly. We struggled to fit two large suitcases for airport runs. Had to fold the rear seats.',
+    },
+    // 1-Star Reviews
+    {
+      name: 'Ramesh Kumar',
+      location: 'Gurugram, Haryana',
+      variant: 'Alpha MT AWD',
+      rating: 1,
+      type: 'negative',
+      date: 'January 18, 2026',
+      title: 'Severe vibration issues and poor dealer support',
+      comment: 'Faced engine vibrations within first 2000 km. The dealer kept the car for a week and couldn\'t resolve it, calling it \'normal behavior\'. Very disappointed with NEXA customer service.',
+    },
+    {
+      name: 'Neha Gupta',
+      location: 'Chandigarh',
+      variant: 'Zeta MT (Mild Hybrid)',
+      rating: 1,
+      type: 'negative',
+      date: 'March 03, 2026',
+      title: 'Faulty battery and electrical glitches',
+      comment: 'Within 3 months of ownership, the smart hybrid battery died twice. Had multiple warning lights on the instrument cluster. The car spent more time at the service center than with me.',
+    },
+    {
+      name: 'Suresh Nair',
+      location: 'Thiruvananthapuram, Kerala',
+      variant: 'Delta CNG',
+      rating: 1,
+      type: 'negative',
+      date: 'May 19, 2026',
+      title: 'Extremely slow pickup and high highway noise',
+      comment: 'CNG power drop is very noticeable. Highway driving is frustrating as the car struggles to cross 100 km/h with AC on. The cabin also gets very noisy at high speeds with poor NVH insulation.',
     },
   ],
 };
