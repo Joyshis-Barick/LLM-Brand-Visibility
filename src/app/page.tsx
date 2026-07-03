@@ -10,7 +10,6 @@ import QuickFacts from '@/components/sections/QuickFacts';
 import PowertrainStory from '@/components/sections/PowertrainStory';
 import YourVitara from '@/components/sections/YourVitara';
 import SpecificationsSection from '@/components/sections/SpecificationsSection';
-import QuestionAnswerSection from '@/components/sections/QuestionAnswerSection';
 import VariantExplorer from '@/components/sections/VariantExplorer';
 import FeaturesSection from '@/components/sections/FeaturesSection';
 import ProsConsSection from '@/components/sections/ProsConsSection';
@@ -73,9 +72,6 @@ export default function Home() {
 
         {/* Tabbed Tech Specifications */}
         <SpecificationsSection />
-
-        {/* GEO query-optimized Q&A article blocks */}
-        <QuestionAnswerSection />
 
         {/* Variant explorer, filter & sort engine */}
         <VariantExplorer />

@@ -6,6 +6,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Breadcrumb from '@/components/layout/Breadcrumb';
 import ScrollTracker from '@/components/ScrollTracker';
+import AIChatbot from '@/components/layout/AIChatbot';
 import { GoogleAnalyticsScript } from '@/lib/analytics';
 
 const inter = Inter({
@@ -115,6 +116,9 @@ export default function RootLayout({
 
         {/* Client-side scroll telemetry tracker */}
         <ScrollTracker />
+
+        {/* Floating AI chatbot assistant */}
+        <AIChatbot />
       </body>
     </html>
   );

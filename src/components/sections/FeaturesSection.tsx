@@ -6,23 +6,23 @@ import { analytics } from '@/lib/analytics';
 
 const tabImages: Record<string, { src: string; alt: string }> = {
   safety: {
-    src: '/images/grand-vitara-hero.png',
+    src: '/images/grand-vitara-safety.png',
     alt: 'Grand Vitara 6 airbag layout — dual front, side and curtain airbags across all seating positions'
   },
   exterior: {
-    src: '/images/grand-vitara-hero.png',
+    src: '/images/grand-vitara-exterior-detail.png',
     alt: 'Grand Vitara front exterior — LED projector headlamps, bold grille and aerodynamic body'
   },
   interior: {
-    src: '/images/grand-vitara-hero.png',
+    src: '/images/grand-vitara-interior-detail.png',
     alt: 'Grand Vitara interior — 9-inch SmartPlay Pro+ touchscreen, dual-zone climate and leatherette seats'
   },
   technology: {
-    src: '/images/grand-vitara-hero.png',
+    src: '/images/grand-vitara-tech-detail.png',
     alt: 'Grand Vitara head-up display and connected car technology — Suzuki Connect integration'
   },
   comfort: {
-    src: '/images/grand-vitara-hero.png',
+    src: '/images/grand-vitara-comfort-detail.png',
     alt: 'Grand Vitara comfort and convenience — ventilated front seats, wireless charging dock and auto climate control'
   }
 };
