@@ -53,13 +53,13 @@ export const siteConfig = {
   /** Navigation links */
   nav: [
     { label: 'Home', href: '/' },
-    { label: 'Cars', href: '#variants' },
     { label: 'Specifications', href: '#specifications' },
+    { label: 'Variants', href: '#variants' },
+    { label: 'Features', href: '#features' },
     { label: 'Reviews', href: '#reviews' },
     { label: 'Comparisons', href: '#comparisons' },
     { label: 'Ownership', href: '#ownership' },
-    { label: 'News', href: '#news' },
-    { label: 'Tools', href: '#tools' },
+    { label: 'FAQ', href: '#faq' },
   ],
 
   /** CTA buttons */

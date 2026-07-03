@@ -19,7 +19,6 @@ import UserReviewIntelligence from '@/components/sections/UserReviewIntelligence
 import OwnershipSection from '@/components/sections/OwnershipSection';
 import ComparisonHub from '@/components/sections/ComparisonHub';
 import FAQSection from '@/components/sections/FAQSection';
-import PeopleAlsoAsk from '@/components/sections/PeopleAlsoAsk';
 import BookingDealerSection from '@/components/sections/BookingDealerSection';
 
 export default function Home() {
@@ -104,9 +103,6 @@ export default function Home() {
 
         {/* FAQ HTML accordion panels */}
         <FAQSection />
-
-        {/* Google PAA panels */}
-        <PeopleAlsoAsk />
       </main>
     </>
   );

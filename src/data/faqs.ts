@@ -15,8 +15,8 @@ export const faqItems: FAQItem[] = [
   {
     id: 'faq-2',
     category: 'General',
-    question: 'Does the Grand Vitara have an All-Wheel Drive (AWD) option?',
-    answer: 'Yes, the Maruti Suzuki Grand Vitara is available with an AWD option named AllGrip Select. It is exclusively offered on the Alpha Manual Transmission (1.5L Mild Hybrid) variant and features four selectable terrain modes: Auto, Sport, Snow, and Lock.',
+    question: 'Does the Grand Vitara have an All-Wheel Drive (AWD) option, and is it good for off-roading?',
+    answer: 'Yes, the Maruti Suzuki Grand Vitara is available with an AWD option named AllGrip Select. It is exclusively offered on the Alpha Manual Transmission (1.5L Mild Hybrid) variant and features four selectable terrain modes: Auto, Sport, Snow, and Lock. Combined with a 210 mm ground clearance, it handles rough paths, snow, and sandy trails easily. However, it lacks low-range gearing and is not suited for extreme rock-crawling off-roading.',
   },
   {
     id: 'faq-3',
@@ -39,8 +39,8 @@ export const faqItems: FAQItem[] = [
   {
     id: 'faq-6',
     category: 'Ownership & Cost',
-    question: 'What is the estimated service cost of the Grand Vitara?',
-    answer: 'The average service cost of a Grand Vitara ranges between ₹3,500 and ₹6,500 per year. The cumulative maintenance cost for 5 years is estimated at ~₹25,000 to ₹26,000, which is extremely affordable for a mid-size SUV.',
+    question: 'What is the estimated service cost and maintenance requirement of the Grand Vitara?',
+    answer: 'The Grand Vitara requires minimal maintenance, with servicing scheduled every 10,000 km or 12 months. The annual paid servicing bill ranges from ₹3,500 to ₹6,500. The cumulative maintenance cost for 5 years is estimated at ~₹25,000 to ₹26,000, which is extremely affordable for a mid-size SUV.',
   },
   {
     id: 'faq-7',
@@ -106,13 +106,13 @@ export const faqItems: FAQItem[] = [
     id: 'faq-17',
     category: 'General',
     question: 'Is the Grand Vitara same as the Toyota Urban Cruiser Hyryder?',
-    answer: 'Yes, both SUVs were co-developed under the Toyota-Suzuki global alliance. They share the same platform (TNGA-B), powertrains, suspension, features, and dimensions. They only differ in exterior design (front grille, headlights, tail lights), interior color schemes, and warranty packages.',
+    answer: 'Yes, both SUVs were co-developed under the Toyota-Suzuki global alliance. They share the same platform (TNGA-B), platform tech, suspension, features, and dimensions. They only differ in exterior design (front grille, headlights, tail lights), interior color schemes, and warranty packages.',
   },
   {
     id: 'faq-18',
     category: 'Features & Safety',
     question: 'Does the Grand Vitara have a sunroof?',
-    answer: 'Yes, Zeta+, Alpha, and Alpha+ variants are equipped with a large double-sliding Panoramic Sunroof.',
+    answer: 'Yes, Zeta+, Alpha, and Alpha+ models come equipped with a dual-sliding Panoramic Sunroof. Note that the double pane slide mechanism is premium, but the interior shade cloth is somewhat thin, allowing light heating inside the cabin during extreme summer seasons.',
   },
   {
     id: 'faq-19',
@@ -148,7 +148,7 @@ export const faqItems: FAQItem[] = [
     id: 'faq-24',
     category: 'Comparisons',
     question: 'Which is better: Grand Vitara or Hyundai Creta?',
-    answer: 'Choose Grand Vitara if your priority is fuel efficiency (strong hybrid achieves 27.97 kmpl), available AWD, low maintenance, and a comfortable ride. Choose Creta if you want more powerful turbo-petrol engines, a diesel engine option, Level 2 ADAS, and a slightly larger cabin.',
+    answer: 'The Maruti Suzuki Grand Vitara excels in fuel economy (achieving 27.97 kmpl with strong hybrid), offers factory S-CNG, AWD capability (AllGrip), and lower overall maintenance costs. The Hyundai Creta counters with more powerful 1.5L Turbo Petrol engines, a diesel engine option, larger cargo boot space (433L vs 373L), and a Level 2 ADAS safety suite. Choose Grand Vitara for city running economy and AWD traction; choose Creta for ADAS and diesel highway cruising.',
   },
   {
     id: 'faq-25',
@@ -178,12 +178,30 @@ export const faqItems: FAQItem[] = [
     id: 'faq-29',
     category: 'Ownership & Cost',
     question: 'What is the waiting period for the Grand Vitara?',
-    answer: 'The waiting period ranges from 1 to 4 weeks depending on the city and variant. Strong hybrid models are usually delivered quicker, while CNG models have the longest queues.',
+    answer: 'The waiting periods vary based on the city and variant choice. On average in 2026, Strong Hybrid variants have the lowest waiting periods (2–4 weeks), followed by standard Petrol models (2–6 weeks). S-CNG variants carry the longest waiting period (typically 4–8 weeks) due to high demand.',
   },
   {
     id: 'faq-30',
     category: 'General',
     question: 'What is the turning radius of the Grand Vitara?',
     answer: 'It has a tight turning radius of 5.4 meters, which is highly agile for a mid-size SUV and makes city parking easier.',
+  },
+  {
+    id: 'faq-31',
+    category: 'General',
+    question: 'Is the Grand Vitara worth buying in 2026?',
+    answer: 'Yes, the Grand Vitara remains a highly compelling value proposition in 2026. Recent price adjustments (reducing select model costs by up to ₹38,900), segment-defining hybrid efficiency, and proven market success (crossing 3 lakh sales) make it a smart and safe choice.',
+  },
+  {
+    id: 'faq-32',
+    category: 'General',
+    question: 'Is the Grand Vitara hybrid system reliable?',
+    answer: 'Yes, extremely reliable. The Intelligent Hybrid powertrain is sourced directly from Toyota, utilizing their globally proven TNGA Atkinson Cycle architecture. Additionally, Maruti Suzuki backs the hybrid battery pack with a reassuring 8-year or 1,60,000 km warranty.',
+  },
+  {
+    id: 'faq-33',
+    category: 'Features & Safety',
+    question: 'What is the Grand Vitara\'s safety crash rating?',
+    answer: 'The Grand Vitara has not been crash-tested by GNCAP or BNCAP as of 2026. However, it is built on Suzuki\'s Global TECT platform (shared with S-Cross, which scored 5★ in Euro NCAP) and comes standard with 6 airbags, ESP, Hill Hold Assist, and disc brakes on all four wheels starting from the Zeta variant.',
   },
 ];
