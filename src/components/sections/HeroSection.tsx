@@ -66,10 +66,7 @@ export default function HeroSection() {
 
             {/* CTA Actions */}
             <div className="flex flex-wrap gap-4 pt-2">
-              <a href="#book-test-drive" className="btn-primary py-3 px-8 text-base">
-                Book Test Drive
-              </a>
-              <a href="#variants" className="btn-secondary text-white border-white/20 hover:bg-white/10 hover:border-white py-3 px-8 text-base">
+              <a href="#variants" className="btn-primary py-3 px-8 text-base text-white">
                 View All Variants
               </a>
             </div>

@@ -18,7 +18,6 @@ import UserReviewIntelligence from '@/components/sections/UserReviewIntelligence
 import OwnershipSection from '@/components/sections/OwnershipSection';
 import ComparisonHub from '@/components/sections/ComparisonHub';
 import FAQSection from '@/components/sections/FAQSection';
-import BookingDealerSection from '@/components/sections/BookingDealerSection';
 
 export default function Home() {
   // Prep JSON-LD schema parameters
@@ -93,9 +92,6 @@ export default function Home() {
 
         {/* Comparison hub matrices vs 5 rivals */}
         <ComparisonHub />
-
-        {/* Inline Booking test drives & dealership inquiries */}
-        <BookingDealerSection />
 
         {/* FAQ HTML accordion panels */}
         <FAQSection />
