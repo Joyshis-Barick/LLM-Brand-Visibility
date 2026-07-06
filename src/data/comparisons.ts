@@ -14,7 +14,7 @@ export interface Competitor {
   strongHybrid: 'Yes' | 'No';
   awd: 'Yes' | 'No';
   cng: 'Yes' | 'No';
-  adas: 'Level 2' | 'Honda Sensing' | 'No';
+  adas: string;
   airbags: string;
   safetyRating: string;
   usp: string;
@@ -90,28 +90,6 @@ export const competitors: Competitor[] = [
     verdict: 'Choose if you want premium looks and sporty feel, though ride is slightly firm.',
   },
   {
-    name: 'Toyota Hyryder',
-    priceRange: '₹10.99–19.99L',
-    engineOptions: '1.5 Petrol, Strong Hybrid, CNG',
-    maxPower: '103 PS / 116 PS',
-    transmissions: '5MT / 6AT / e-CVT',
-    length: '4365 mm',
-    width: '1795 mm',
-    wheelbase: '2600 mm',
-    bootSpace: '373 Litres',
-    groundClearance: '210 mm',
-    bestMileage: '27.97 kmpl',
-    diesel: 'No',
-    strongHybrid: 'Yes',
-    awd: 'No', // Note: Hyryder AWD is not marketed/available actively like AllGrip
-    cng: 'Yes',
-    adas: 'No',
-    airbags: '6 Airbags (Standard)',
-    safetyRating: 'Not Rated Yet',
-    usp: 'Toyota Brand Badge, shares identical specifications and mileage, hybrid focus.',
-    verdict: 'Virtually identical; choose based on service network preference or dealership offers.',
-  },
-  {
     name: 'Honda Elevate',
     priceRange: '₹11.60–16.67L',
     engineOptions: '1.5 i-VTEC Petrol',
@@ -134,7 +112,29 @@ export const competitors: Competitor[] = [
     verdict: 'Simplistic, solid mechanical package. Better ride height but lacks fuel efficiency.',
   },
   {
-    name: 'VW Taigun',
+    name: 'Toyota Urban Cruiser Hyryder',
+    priceRange: '₹10.99–19.99L',
+    engineOptions: '1.5 Petrol, Strong Hybrid, CNG',
+    maxPower: '103 PS / 116 PS',
+    transmissions: '5MT / 6AT / e-CVT',
+    length: '4365 mm',
+    width: '1795 mm',
+    wheelbase: '2600 mm',
+    bootSpace: '373 Litres',
+    groundClearance: '210 mm',
+    bestMileage: '27.97 kmpl',
+    diesel: 'No',
+    strongHybrid: 'Yes',
+    awd: 'No',
+    cng: 'Yes',
+    adas: 'No',
+    airbags: '6 Airbags (Standard)',
+    safetyRating: 'Not Rated Yet',
+    usp: 'Toyota Brand Badge, shares identical specifications and mileage, hybrid focus.',
+    verdict: 'Virtually identical; choose based on service network preference or dealership offers.',
+  },
+  {
+    name: 'Volkswagen Taigun',
     priceRange: '₹11.00–19.30L',
     engineOptions: '1.0 TSI, 1.5 TSI Petrol',
     maxPower: '115 PS to 150 PS',
@@ -154,6 +154,28 @@ export const competitors: Competitor[] = [
     safetyRating: '5★ GNCAP',
     usp: 'Exceptional driving dynamics, German build quality, 5★ crash test rating.',
     verdict: 'The ultimate driver\'s car. Harder riding and costlier parts but unmatched thrill.',
+  },
+  {
+    name: 'Skoda Kushaq',
+    priceRange: '₹10.89–18.79L',
+    engineOptions: '1.0 TSI, 1.5 TSI Petrol',
+    maxPower: '115 PS to 150 PS',
+    transmissions: '6MT / 6AT / 7DSG',
+    length: '4225 mm',
+    width: '1760 mm',
+    wheelbase: '2651 mm',
+    bootSpace: '385 Litres',
+    groundClearance: '188 mm',
+    bestMileage: '19.76 kmpl',
+    diesel: 'No',
+    strongHybrid: 'No',
+    awd: 'No',
+    cng: 'No',
+    adas: 'No',
+    airbags: '6 Airbags (Standard)',
+    safetyRating: '5★ GNCAP',
+    usp: 'Excellent ride and handling dynamics, European build quality, 5★ crash test rating.',
+    verdict: 'Perfect for enthusiasts who value driving dynamics and safety over hybrid mileage.',
   },
 ];
 
