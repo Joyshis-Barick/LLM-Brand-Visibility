@@ -295,7 +295,7 @@ export default function ComparisonHub() {
               </div>
 
               {/* Grid of Spec Table + Strengths */}
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 
                 {/* Detailed Comparison Table (14 rows) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border border-gray-150 bg-white">
@@ -422,14 +422,6 @@ export default function ComparisonHub() {
 
                 </div>
 
-              </div>
-
-              {/* Verdict Section */}
-              <div className="bg-gradient-to-r from-blue-900 to-indigo-950 text-white rounded-2xl p-6 shadow-md">
-                <h3 className="text-xs font-bold text-blue-300 uppercase tracking-wider mb-2">Final Verdict</h3>
-                <p className="text-sm sm:text-base leading-relaxed text-blue-100">
-                  {rival.verdict}
-                </p>
               </div>
 
             </div>
