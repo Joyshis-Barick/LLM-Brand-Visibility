@@ -28,209 +28,214 @@ interface ComparisonData {
 }
 
 const detailedComparisons: Record<string, ComparisonData> = {
-  'Hyundai Creta': {
-    name: 'Hyundai Creta',
-    summary: 'The comparison between the Maruti Suzuki Grand Vitara and the Hyundai Creta represents the ultimate battle in the Indian mid-size SUV segment. While the Grand Vitara leverages its advanced Suzuki-Toyota global alliance technology to deliver a class-leading strong hybrid system and off-road capable AllGrip AWD, the Hyundai Creta focuses heavily on premium tech features, high-performance engines, and a complete suite of Level 2 ADAS active safety. The Grand Vitara is built for maximum city fuel economy and rough terrain agility, whereas the Creta serves as a tech-focused premium family cruiser with larger storage options. In terms of dimensions, both share a similar footprint, but the Creta offers more interior rear-seat space and a significantly larger boot space of 433 Litres compared to the Grand Vitara\'s 373 Litres (which shrinks to 255 Litres in the Strong Hybrid variant to house the battery pack).',
+  'Maruti Suzuki Fronx': {
+    name: 'Maruti Suzuki Fronx',
+    summary: 'The Maruti Suzuki Fronx is a premium compact coupé crossover that shares NEXA floor space with the Grand Vitara. While the Grand Vitara is a larger C-segment SUV offering class-leading strong hybrid powertrains and off-road capable AllGrip AWD, the Fronx caters to buyers looking for a more compact, styling-focused, and highly agile city runabout. The Fronx offers a punchy 1.0-litre BoosterJet turbo petrol engine option, making it very engaging to drive, and shares the 1.2-litre naturally aspirated engine for budget buyers. Dimensions-wise, the Fronx fits under the 4-meter tax bracket, which makes it easier to park in tight spots and results in a lower entry price.',
     gvStrengths: [
-      'Exceptional strong hybrid fuel efficiency of 27.97 kmpl (certified by ARAI)',
-      'Suzuki AllGrip Select AWD system for off-road traction and terrain control',
-      'Lower maintenance cost estimate (~Rs. 25,000 total for 5 years)',
-      'Toyota-derived hybrid architecture with a robust 8 years/1,60,000 km battery warranty',
-      'Option for factory-fitted CNG for economical daily city running'
+      'Larger overall size, cabin width, and rear legroom (C-segment SUV vs sub-4m crossover)',
+      'Intelligent strong hybrid powertrain offering an exceptional 27.97 kmpl mileage',
+      'Suzuki AllGrip Select AWD system for snow, mud, and sand traction control',
+      'More premium cabin features including panoramic sunroof and ventilated front seats',
+      'Larger boot capacity (373L vs Fronx\'s 308L)'
     ],
     rivalStrengths: [
-      'Level 2 ADAS safety suite featuring forward collision warning, lane assist, and adaptive cruise control',
-      'Refined and torque-rich 1.5L CRDi Diesel engine option for long-range highway cruising',
-      'Powerful 1.5L Turbo Petrol engine option producing a punchy 160 PS of power',
-      'Larger luggage compartment offering 433 Litres of cargo space across all variants'
+      'Very compact dimensions under 4 meters, making it highly agile in heavy traffic',
+      'Punchy 1.0L BoosterJet turbo petrol engine option delivering 147.6 Nm torque',
+      'Significantly lower starting price, making it highly accessible for budget buyers',
+      'Quirky and aggressive coupé SUV styling highlights'
     ],
-    verdict: 'Choose the Maruti Suzuki Grand Vitara if your priority is city fuel economy, low long-term running and maintenance costs, or if you need the security of all-weather AWD traction. Choose the Hyundai Creta if you are looking for advanced active safety (ADAS), want a refined diesel highway tourer, or prioritize cabin tech and large cargo capacity.',
+    verdict: 'Choose the Maruti Suzuki Fronx if you want a stylish, compact, and affordable city crossover that is easy to drive and pocket-friendly. Choose the Grand Vitara if you need a larger family SUV, want maximum strong hybrid fuel efficiency, or require occasional AWD capabilities.',
     specs: {
-      price: '₹10.79–20.50 Lakh',
-      mileage: '17.4–21.8 kmpl',
-      engine: '1.5L Petrol / 1.5L Turbo Petrol / 1.5L Diesel',
-      power: '115 PS (NA & Diesel) / 160 PS (Turbo)',
-      torque: '144 Nm (NA) / 250 Nm (Diesel) / 253 Nm (Turbo)',
+      price: '₹7.51–13.04 Lakh',
+      mileage: '20.01–22.89 kmpl',
+      engine: '1.2L Petrol / 1.0L Turbo Petrol / 1.2L CNG',
+      power: '89.73 PS (1.2L) / 100 PS (Turbo)',
+      torque: '113 Nm (1.2L) / 147.6 Nm (Turbo)',
       groundClearance: '190 mm',
-      bootSpace: '433 Litres',
-      fuelTank: '50 Litres',
-      transmission: '6MT / IVT / 7DCT / 6AT',
-      airbags: '6 Airbags (Standard across all variants)',
-      adas: 'Yes (Level 2 Active Safety)',
+      bootSpace: '308 Litres',
+      fuelTank: '37 Litres',
+      transmission: '5MT / 5AMT / 6AT',
+      airbags: '6 Airbags (Zeta & Alpha, dual standard on base)',
+      adas: 'No',
       awd: 'No (Front-Wheel Drive Only)',
-      hybrid: 'No (Mild standard idle stop only)',
-      warranty: '3 Years / Unlimited km'
+      hybrid: 'No (Mild smart hybrid setup only)',
+      warranty: '2 Years / 40,000 km'
     }
   },
-  'Kia Seltos': {
-    name: 'Kia Seltos',
-    summary: 'The Maruti Suzuki Grand Vitara and the Kia Seltos appeal to two distinct buyer profiles in the mid-size C-SUV segment. The Seltos is designed to turn heads with its bold styling, premium dual-pane screen setup, sporty interior details, and dynamic performance engine lineup. On the other hand, the Grand Vitara emphasizes long-term value, excellent ride comfort, and exceptional fuel economy via its petrol-electric strong hybrid powertrain. Dimensions-wise, the Seltos is slightly longer and wider, offering a more planted feel on curves, but the Grand Vitara boasts superior ground clearance at 210 mm compared to Seltos\'s 190 mm. The Grand Vitara excels as a comfortable, practical daily commuter, while the Seltos represents a more premium, safety-validated highway machine with its 5-star BNCAP safety rating.',
+  'Maruti Suzuki Baleno': {
+    name: 'Maruti Suzuki Baleno',
+    summary: 'The Maruti Suzuki Baleno is NEXA\'s bestselling premium hatchback and serves as the baseline platform sibling to several premium models. Comparing it with the Grand Vitara highlights the choice between a classic premium hatchback and a flagship C-segment SUV. The Baleno focuses heavily on urban practicality, packing high cabin space, excellent fuel economy, and advanced features like a head-up display and 360-degree camera at an affordable price point. The Grand Vitara sits higher in the hierarchy, offering a much more commanding road stance, higher ground clearance (210 mm vs 170 mm), and advanced drivetrains including AllGrip AWD and a full strong hybrid system.',
     gvStrengths: [
-      'Top-tier fuel efficiency reaching up to 27.97 kmpl under Strong Hybrid system',
-      'Higher ground clearance of 210 mm vs Seltos\'s 190 mm to clear bad potholes',
-      'AllGrip AWD option for sand, snow, and lock-mode traction control',
-      'Very low maintenance costs backed by NEXA dealership service density',
-      'Comfort-tuned suspension layout that absorbs road joints smoothly'
+      'Commanding SUV seating position with high visibility and 210 mm ground clearance',
+      'Strong hybrid system delivering 27.97 kmpl city fuel efficiency',
+      'Advanced AllGrip Select AWD system for off-road and all-weather capability',
+      'Sleek double-sliding panoramic sunroof and premium seat ventilation',
+      'Higher safety rating potential and larger crash structure footprint'
     ],
     rivalStrengths: [
-      '5-Star safety crash test rating validated by BNCAP',
-      'Premium dual 10.25-inch panoramic screens with detailed graphics',
-      'Level 2 ADAS suite and blind-view monitors for highway safety',
-      'Strong highway performance with the 1.5L turbo petrol engine'
+      'Extremely affordable pricing with low upfront cost',
+      'Lightweight body resulting in highly responsive city performance from the 1.2L engine',
+      'Very high fuel economy of up to 22.94 kmpl (Petrol) and 30.61 km/kg (CNG)',
+      'Spacious hatchback layout with comfortable rear seating for city commutes'
     ],
-    verdict: 'The Kia Seltos is the ideal pick for buyers looking for modern styling, high safety ratings, and sporty performance. The Grand Vitara is the sensible choice for city commuters seeking low running costs, reliable long-term durability, and comfortable daily urban driving.',
+    verdict: 'Choose the Baleno if you want a premium, high-tech hatchback for city commuting on a budget. Choose the Grand Vitara if you want a rugged C-segment SUV with high road presence, superior ground clearance, and hybrid technology.',
     specs: {
-      price: '₹10.99–20.00 Lakh',
-      mileage: '17.0–20.8 kmpl',
-      engine: '1.5L Petrol / 1.5L Turbo Petrol / 1.5L Diesel',
-      power: '115 PS (NA & Diesel) / 160 PS (Turbo)',
-      torque: '144 Nm (NA) / 250 Nm (Diesel) / 253 Nm (Turbo)',
-      groundClearance: '190 mm',
-      bootSpace: '433–447 Litres',
-      fuelTank: '50 Litres',
-      transmission: '6MT / IVT / 6iMT / 7DCT / 6AT',
-      airbags: '6 Airbags (Standard across all variants)',
-      adas: 'Yes (Level 2 Active Safety)',
-      awd: 'No (Front-Wheel Drive Only)',
-      hybrid: 'No (Mild standard idle stop only)',
-      warranty: '3 Years / Unlimited km'
+      price: '₹6.66–9.88 Lakh',
+      mileage: '22.35–22.94 kmpl',
+      engine: '1.2L Petrol / 1.2L CNG',
+      power: '89.73 PS @ 6,000 rpm',
+      torque: '113 Nm @ 4,400 rpm',
+      groundClearance: '170 mm',
+      bootSpace: '318 Litres',
+      fuelTank: '37 Litres',
+      transmission: '5MT / 5AMT',
+      airbags: '6 Airbags (Zeta & Alpha, dual standard on base)',
+      adas: 'No',
+      awd: 'No',
+      hybrid: 'No (Standard smart hybrid idle stop)',
+      warranty: '2 Years / 40,000 km'
     }
   },
-  'Honda Elevate': {
-    name: 'Honda Elevate',
-    summary: 'The Maruti Suzuki Grand Vitara and the Honda Elevate represent two very different philosophies of automotive engineering. The Honda Elevate is a simple, robust, naturally aspirated petrol SUV that relies on a single 1.5-litre i-VTEC engine to deliver linear, reliable performance, paired with a segment-best ground clearance of 220 mm and a class-leading boot capacity of 458 Litres. The Grand Vitara is a modern, high-efficiency hybrid machine that offers multiple drivetrain options including S-CNG, Mild Hybrid with AWD, and Strong Hybrid, catering to high-mileage drivers who want to minimize fuel expenses. The Elevate excels at simplistic cabin comfort and cargo space, while the Grand Vitara is a technical showcase of high efficiency and multi-terrain capabilities.',
+  'Maruti Suzuki Jimny': {
+    name: 'Maruti Suzuki Jimny',
+    summary: 'The Maruti Suzuki Jimny and the Grand Vitara represent NEXA\'s two distinct approaches to multi-terrain utility. While the Grand Vitara is a refined, comfortable, and highly efficient mid-size family SUV suited for city commutes and long highway runs (using a monocoque chassis and optional AllGrip Select AWD), the Jimny is a dedicated lifestyle off-roader. The Jimny uses a heavy-duty ladder-frame chassis, 3-link rigid axle suspension with coil springs, and Suzuki\'s AllGrip Pro 4x4 system with a low-range transfer gear case, making it built to conquer extreme rock crawling and forest trails.',
     gvStrengths: [
-      'Unrivaled strong hybrid fuel economy (27.97 kmpl vs Elevate\'s 16.92 kmpl)',
-      'Available AllGrip AWD for light off-roading',
-      'Silent EV-mode startup and city crawling using the electric motor',
-      'Multiple fuel options including S-CNG for low-cost running',
-      'Sleek double-sliding panoramic sunroof'
+      'Vastly superior family passenger space and cabin refinement',
+      'Unmatched strong hybrid efficiency (27.97 kmpl vs Jimny\'s 16.94 kmpl)',
+      'Much larger luggage boot space (373 Litres vs Jimny\'s 208 Litres)',
+      'Highly refined highway cruising behavior with modern monocoque suspension',
+      'Premium creature comforts like panoramic sunroof, HUD, and ventilated seats'
     ],
     rivalStrengths: [
-      'Class-leading boot space of 458 Litres compared to Grand Vitara\'s 373L/255L',
-      'Highest ground clearance in the segment at 220 mm',
-      'Honda Sensing ADAS package (adaptive cruise, collision mitigation)',
-      'Simplistic and reliable mechanical layout with low repair complexity'
+      'Heavy-duty AllGrip Pro 4x4 system featuring low-range transfer gears (2H, 4H, 4L)',
+      'Rugged body-on-frame (ladder frame) chassis built for extreme torture trails',
+      'Excellent off-road parameters: 36-degree approach, 24-degree ramp breakover, and 50-degree departure angles',
+      'Quirky, retro-classic lifestyle design with high customization potential'
     ],
-    verdict: 'The Honda Elevate is the best choice for practical buyers who want a spacious, high-clearance SUV and prefer mechanical simplicity. The Grand Vitara is far superior for high-mileage commuters where fuel economy is the primary concern.',
+    verdict: 'Choose the Jimny if you are an adventure seeker looking for a dedicated off-road vehicle capable of scaling extreme terrain. Choose the Grand Vitara if you want a comfortable, high-efficiency daily family SUV that can handle rough roads and occasional mild trails.',
     specs: {
-      price: '₹11.60–16.67 Lakh',
-      mileage: '15.31–16.92 kmpl',
-      engine: '1.5L i-VTEC DOHC Petrol',
-      power: '121 PS @ 6,600 rpm',
-      torque: '145 Nm @ 4,300 rpm',
-      groundClearance: '220 mm',
-      bootSpace: '458 Litres',
-      fuelTank: '40 Litres',
-      transmission: '6MT / CVT',
-      airbags: '6 Airbags (Standard on top trims, dual standard on base)',
-      adas: 'Yes (Honda Sensing ADAS)',
-      awd: 'No (Front-Wheel Drive Only)',
-      hybrid: 'No (Standard Petrol Engine)',
-      warranty: '3 Years / Unlimited km'
-    }
-  },
-  'Toyota Urban Cruiser Hyryder': {
-    name: 'Toyota Urban Cruiser Hyryder',
-    summary: 'The comparison between the Maruti Suzuki Grand Vitara and the Toyota Urban Cruiser Hyryder is a sibling rivalry, as both vehicles were co-developed under the global alliance between Toyota and Suzuki. They are manufactured on the same assembly line and share the identical Global TECT platform, powertrain options, safety kits, and dimensions. The only variations are cosmetic, including distinct front grille layouts, headlights, tail-lamp structures, interior cabin color patterns, and warranty packages.',
-    gvStrengths: [
-      'More extensive Maruti Suzuki service network across semi-urban and rural areas',
-      'Premium NEXA dealership network buying experience',
-      'Slightly lower replacement part prices and high service availability',
-      'AllGrip AWD variant offers a sportier front grille treatment'
-    ],
-    rivalStrengths: [
-      'Toyota brand badge appeal and legacy hybrid reputation',
-      'Unique dual-tone premium interior options',
-      'dealership specific warranty offers and Toyota service touchpoints'
-    ],
-    verdict: 'Since both SUVs are mechanically identical and deliver the same mileage and performance, your choice should depend on visual styling preferences, immediate dealership waiting periods, and discount offers.',
-    specs: {
-      price: '₹10.99–19.99 Lakh',
-      mileage: '20.58–27.97 kmpl',
-      engine: '1.5L Mild Hybrid / 1.5L Strong Hybrid / 1.5L CNG',
-      power: '103 PS (Mild) / 115.56 PS (Strong)',
-      torque: '136.8 Nm (Mild) / 122 Nm + 141 Nm (Strong)',
+      price: '₹12.74–14.79 Lakh',
+      mileage: '16.39–16.94 kmpl',
+      engine: '1.5L K15B Petrol',
+      power: '104.8 PS @ 6,000 rpm',
+      torque: '134.2 Nm @ 4,000 rpm',
       groundClearance: '210 mm',
-      bootSpace: '373 Litres (255L Hybrid)',
+      bootSpace: '208 Litres',
+      fuelTank: '40 Litres',
+      transmission: '5MT / 4AT',
+      airbags: '6 Airbags (Standard across all variants)',
+      adas: 'No',
+      awd: 'Yes (AllGrip Pro 4x4 with low-range transfer case)',
+      hybrid: 'No',
+      warranty: '2 Years / 40,000 km'
+    }
+  },
+  'Maruti Suzuki XL6': {
+    name: 'Maruti Suzuki XL6',
+    summary: 'The Maruti Suzuki XL6 and the Grand Vitara serve as NEXA\'s premium family utility models. The XL6 is a 3-row, 6-seater premium multi-purpose vehicle (MPV) designed around passenger spacing and utility, featuring individual second-row captain seats with recline and armrests. The Grand Vitara is a 2-row, 5-seater mid-size SUV focusing on styling, high ground clearance, and advanced drivetrains. Both models share the K15C 1.5-litre Smart Hybrid petrol engine configuration, but the Grand Vitara offers the superior strong hybrid powertrain and AllGrip AWD.',
+    gvStrengths: [
+      'Modern, muscular SUV road presence and high seating position',
+      'Intelligent strong hybrid engine option with class-leading 27.97 kmpl mileage',
+      'Suzuki AllGrip Select AWD system for sandy and slippery road conditions',
+      'Higher unladen ground clearance (210 mm vs XL6\'s 180 mm)',
+      'Premium C-SUV features such as panoramic sunroof and wireless charger'
+    ],
+    rivalStrengths: [
+      'Three-row seating layout with a total carrying capacity of 6 passengers',
+      'Second-row captain seats offering executive comfort with armrests',
+      'Easy entry and exit for elderly passengers due to MPV design',
+      'Massive boot space up to 550 Litres when the third row is folded flat'
+    ],
+    verdict: 'Choose the NEXA XL6 if you have a family of 6, prioritize captain-seat comfort, and need 3-row passenger space. Choose the Grand Vitara if you prefer SUV styling, require maximum fuel efficiency, or want off-road AWD capabilities.',
+    specs: {
+      price: '₹11.61–14.77 Lakh',
+      mileage: '20.27–20.97 kmpl',
+      engine: '1.5L Petrol / 1.5L CNG',
+      power: '103 PS @ 6,000 rpm',
+      torque: '136.8 Nm @ 4,400 rpm',
+      groundClearance: '180 mm',
+      bootSpace: '209-550 Litres',
       fuelTank: '45 Litres',
-      transmission: '5MT / 6AT / e-CVT',
-      airbags: '6 Airbags (Zeta & Above, Dual on entry models)',
-      adas: 'No (Not offered on either car)',
-      awd: 'No (Active line only, AWD restricted to Grand Vitara)',
-      hybrid: 'Yes (Strong & Mild Hybrid Options)',
-      warranty: '3 Years / 1,00,000 km'
+      transmission: '5MT / 6AT',
+      airbags: '4 Airbags (Dual front + side)',
+      adas: 'No',
+      awd: 'No',
+      hybrid: 'No (Mild smart hybrid setup only)',
+      warranty: '2 Years / 40,000 km'
     }
   },
-  'Volkswagen Taigun': {
-    name: 'Volkswagen Taigun',
-    summary: 'The Maruti Suzuki Grand Vitara and the Volkswagen Taigun represent the classic choice between fuel efficiency and driving pleasure. The Volkswagen Taigun is an enthusiast\'s dream, featuring German engineering, a robust 5-star GNCAP safety rating, and punchy TSI turbocharged petrol engines that deliver outstanding high-speed stability and handling dynamics. The Grand Vitara is designed as a comfortable, highly economical cruiser, trading top-end acceleration for lower running costs, softer suspension damping, and multiple alternative fuel choices.',
+  'Maruti Suzuki Invicto': {
+    name: 'Maruti Suzuki Invicto',
+    summary: 'The Maruti Suzuki Invicto is NEXA\'s flagship luxury MPV, representing the absolute pinnacle of Maruti\'s product range. Comparing it with the Grand Vitara highlights the choice between a flagship C-segment SUV and a premium luxury 3-row hybrid MPV. Both vehicles utilize advanced Toyota-derived strong hybrid drivetrains, but the Invicto is a much larger, more powerful vehicle featuring a 2.0-litre strong hybrid system producing 186 PS, compared to the Grand Vitara\'s 1.5-litre hybrid producing 115.56 PS. The Invicto is built for sheer executive comfort and luxury space, while the Grand Vitara is a compact, sporty, and highly efficient daily SUV.',
     gvStrengths: [
-      'Vastly superior city and highway mileage (27.97 kmpl strong hybrid)',
-      'Comfort-oriented, softer suspension that glides over potholes',
-      'Lower annual maintenance costs and massive spare parts network',
-      'AWD variant (AllGrip) for off-road traction control'
+      'Vastly more affordable pricing (Grand Vitara starts at less than half the Invicto\'s price)',
+      'Available AllGrip AWD for light off-roading (Invicto is FWD only)',
+      'Slightly higher fuel economy (27.97 kmpl vs Invicto\'s 23.24 kmpl)',
+      'More compact size for easy driving and parking in tight urban lanes',
+      'Option for factory-fitted CNG and manual transmission variants'
     ],
     rivalStrengths: [
-      '5-Star Global NCAP crash safety rating with heavy-gauge steel build',
-      'Punchy turbo-charged TSI engine delivering 150 PS of sporty power',
-      'Very direct, communicative steering and handling on winding roads',
-      'Higher standard warranty of 4 Years / 1,00,000 km'
+      'Flagship space with a 7 or 8-seater 3-row cabin configuration',
+      'Refined and powerful 2.0L strong hybrid system delivering a punchy 186 PS',
+      'Ultra-premium luxury features: powered driver seat with memory, powered tailgate, and dual-zone AC',
+      'Massive luggage boot capacity of up to 690 Litres with rear seats folded'
     ],
-    verdict: 'Choose the Volkswagen Taigun if you love driving, value high-speed confidence, and want solid crash safety validation. Choose the Grand Vitara if you want a reliable, soft-riding daily commuter with low fuel bills.',
+    verdict: 'Choose the Maruti Suzuki Invicto if you want the ultimate executive luxury, need 3-row seating for a large family, and have a premium budget. Choose the Grand Vitara if you want an efficient, agile C-SUV with AWD capabilities at a more accessible price point.',
     specs: {
-      price: '₹11.00–19.30 Lakh',
-      mileage: '17.8–19.98 kmpl',
-      engine: '1.0L TSI / 1.5L TSI Turbo Petrol',
-      power: '115 PS (1.0L) / 150 PS (1.5L)',
-      torque: '178 Nm (1.0L) / 250 Nm (1.5L)',
-      groundClearance: '188 mm',
-      bootSpace: '385 Litres',
-      fuelTank: '50 Litres',
-      transmission: '6MT / 6AT / 7DSG',
-      airbags: '6 Airbags (Standard across high trims)',
-      adas: 'No (Not offered on Taigun)',
+      price: '₹25.21–28.92 Lakh',
+      mileage: '23.24 kmpl',
+      engine: '2.0L Strong Hybrid Petrol',
+      power: '186 PS (Combined System Power)',
+      torque: '188 Nm (Engine) / 206 Nm (Electric Motor)',
+      groundClearance: '185 mm',
+      bootSpace: '239-690 Litres',
+      fuelTank: '52 Litres',
+      transmission: 'e-CVT Automatic',
+      airbags: '6 Airbags (Standard across all variants)',
+      adas: 'No',
       awd: 'No (Front-Wheel Drive Only)',
-      hybrid: 'No (Mild standard idle stop only)',
-      warranty: '4 Years / 1,00,000 km'
+      hybrid: 'Yes (Strong Hybrid system standard)',
+      warranty: '2 Years / 40,000 km'
     }
   },
-  'Skoda Kushaq': {
-    name: 'Skoda Kushaq',
-    summary: 'The Maruti Suzuki Grand Vitara and the Skoda Kushaq are two distinct approaches to the premium mid-size SUV segment. The Skoda Kushaq, built on the MQB-A0-IN platform, focuses on robust European build quality, a 5-star GNCAP safety rating, and sporty handling dynamics powered by high-torque TSI turbo engines. The Grand Vitara focuses on cost-effectiveness, offering multiple powertrains, low maintenance costs, and class-leading mileage via its Toyota-sourced strong hybrid system.',
+  'Maruti Suzuki Ignis': {
+    name: 'Maruti Suzuki Ignis',
+    summary: 'The Maruti Suzuki Ignis is NEXA\'s entry-level premium compact hatchback, designed specifically for tight urban spaces. Comparing the Ignis and the Grand Vitara highlights the entry and exit points of the NEXA premium range. The Ignis is a quirky, retro-styled tallboy hatchback powered by a reliable 1.2-litre K-series engine, focusing on extreme affordability, ease of parking, and high city fuel economy. The Grand Vitara represents NEXA\'s flagship SUV status, bringing C-segment size, advanced strong hybrid technology, all-wheel drive, and premium cabin equipment.',
     gvStrengths: [
-      'Class-leading fuel economy (up to 27.97 kmpl vs Kushaq\'s 19.76 kmpl)',
-      'Softer ride quality over rough urban surfaces and speed bumps',
-      'AllGrip AWD option for snow and sand terrain capability',
-      'Much lower cost of ownership and parts availability'
+      'Commanding SUV stance, higher ground clearance (210 mm vs 180 mm), and larger road presence',
+      'Advanced strong hybrid powertrain delivering a certified mileage of 27.97 kmpl',
+      'Full safety suite: 6 airbags, ESP, and all four disc brakes standard from mid trims',
+      'Advanced features including panoramic sunroof, HUD, 360-degree camera, and ventilated seats',
+      'AllGrip AWD for active multi-terrain traction control'
     ],
     rivalStrengths: [
-      '5-Star crash safety rating from Global NCAP',
-      'Solid, premium European cabin build quality and high stability',
-      'Punchy mid-range acceleration using 1.0L and 1.5L TSI engines'
+      'Very compact urban dimensions, ideal for heavy traffic and tight lanes',
+      'Extremely tight turning radius of 4.7 meters for effortless maneuvering',
+      'Most affordable model in the NEXA lineup, making it a great budget city runabout',
+      'Low kerb weight resulting in peppy city performance from the K12 engine'
     ],
-    verdict: 'Choose the Skoda Kushaq if you prioritize safety, solid build quality, and engaging driving dynamics. Choose the Grand Vitara if you want a practical, highly efficient daily vehicle that is cheap to run and maintain.',
+    verdict: 'Choose the Ignis if you are on a budget and want a compact, quirky, and easy-to-park urban hatchback for heavy daily traffic. Choose the Grand Vitara if you want a premium C-segment SUV with high comfort, safety, and advanced hybrid tech.',
     specs: {
-      price: '₹10.89–18.79 Lakh',
-      mileage: '17.8–19.76 kmpl',
-      engine: '1.0L TSI / 1.5L TSI Turbo Petrol',
-      power: '115 PS (1.0L) / 150 PS (1.5L)',
-      torque: '178 Nm (1.0L) / 250 Nm (1.5L)',
-      groundClearance: '188 mm',
-      bootSpace: '385 Litres',
-      fuelTank: '50 Litres',
-      transmission: '6MT / 6AT / 7DSG',
-      airbags: '6 Airbags (Standard across high trims)',
-      adas: 'No (Not offered on Kushaq)',
-      awd: 'No (Front-Wheel Drive Only)',
-      hybrid: 'No (Mild standard idle stop only)',
-      warranty: '4 Years / 1,00,000 km'
+      price: '₹5.84–8.25 Lakh',
+      mileage: '20.89 kmpl',
+      engine: '1.2L K12M Petrol',
+      power: '83 PS @ 6,000 rpm',
+      torque: '113 Nm @ 4,200 rpm',
+      groundClearance: '180 mm',
+      bootSpace: '260 Litres',
+      fuelTank: '32 Litres',
+      transmission: '5MT / 5AMT',
+      airbags: 'Dual Airbags (Standard)',
+      adas: 'No',
+      awd: 'No',
+      hybrid: 'No (Standard Petrol Engine)',
+      warranty: '2 Years / 40,000 km'
     }
   }
 };
 
 export default function ComparisonHub() {
-  const [selectedCompetitor, setSelectedCompetitor] = useState('Hyundai Creta');
+  const [selectedCompetitor, setSelectedCompetitor] = useState('Maruti Suzuki Fronx');
 
   const handleCompetitorChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
     setSelectedCompetitor(e.target.value);
@@ -248,7 +253,7 @@ export default function ComparisonHub() {
       {/* Dynamic Selector Dropdown */}
       <div className="max-w-md mx-auto md:mx-0 mb-10">
         <label htmlFor="competitor-select" className="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">
-          Select Rival SUV for Comparison:
+          Select NEXA Car for Comparison:
         </label>
         <div className="relative">
           <select
@@ -408,7 +413,7 @@ export default function ComparisonHub() {
                   {/* Competitor Strengths Section */}
                   <div className="bg-blue-50/40 border border-blue-100 rounded-2xl p-5">
                     <h4 className="text-xs font-bold text-blue-800 uppercase tracking-wider mb-3">
-                      Why Choose {rival.name}?
+                      Why Choose {rival.name.replace('Maruti Suzuki ', '')}?
                     </h4>
                     <ul className="space-y-2.5 text-xs text-gray-700">
                       {rival.rivalStrengths.map((str, idx) => (

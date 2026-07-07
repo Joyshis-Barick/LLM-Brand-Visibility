@@ -22,7 +22,7 @@ export const faqItems: FAQItem[] = [
     id: 'faq-3',
     category: 'Features & Safety',
     question: 'Does the Grand Vitara have ADAS?',
-    answer: 'No, the Grand Vitara does not offer ADAS (Advanced Driver Assistance Systems) on any variant as of the current 2025-2026 model lineup. Main rivals like the Creta, Seltos, and Elevate do offer ADAS on their higher-spec trims.',
+    answer: 'No, the Grand Vitara does not offer ADAS (Advanced Driver Assistance Systems) on any variant as of the current model lineup. Within the NEXA range, only the Invicto offers advanced driver assistance features, while the C-SUV and compact vehicle segments prioritize smart hybrid features and safety packages.',
   },
   {
     id: 'faq-4',
@@ -105,8 +105,8 @@ export const faqItems: FAQItem[] = [
   {
     id: 'faq-17',
     category: 'General',
-    question: 'Is the Grand Vitara same as the Toyota Urban Cruiser Hyryder?',
-    answer: 'Yes, both SUVs were co-developed under the Toyota-Suzuki global alliance. They share the same platform (TNGA-B), platform tech, suspension, features, and dimensions. They only differ in exterior design (front grille, headlights, tail lights), interior color schemes, and warranty packages.',
+    question: 'Is the Grand Vitara similar to the NEXA Fronx?',
+    answer: 'Within the NEXA crossover and SUV hierarchy, the Grand Vitara sits above the Fronx. While the Fronx is a sub-4m compact crossover based on the Baleno platform, the Grand Vitara is a larger C-segment SUV built on the Global TECT platform, offering a strong hybrid engine and AllGrip AWD.',
   },
   {
     id: 'faq-18',
@@ -147,14 +147,14 @@ export const faqItems: FAQItem[] = [
   {
     id: 'faq-24',
     category: 'Comparisons',
-    question: 'Which is better: Grand Vitara or Hyundai Creta?',
-    answer: 'The Maruti Suzuki Grand Vitara excels in fuel economy (achieving 27.97 kmpl with strong hybrid), offers factory S-CNG, AWD capability (AllGrip), and lower overall maintenance costs. The Hyundai Creta counters with more powerful 1.5L Turbo Petrol engines, a diesel engine option, larger cargo boot space (433L vs 373L), and a Level 2 ADAS safety suite. Choose Grand Vitara for city running economy and AWD traction; choose Creta for ADAS and diesel highway cruising.',
+    question: 'Which is better: Grand Vitara or Maruti Suzuki Fronx?',
+    answer: 'The Maruti Suzuki Grand Vitara is a larger C-segment SUV that offers superior interior space, a strong hybrid powertrain with 27.97 kmpl fuel efficiency, and AllGrip Select AWD for bad roads. The Fronx is a sub-4m coupé crossover that is more compact, easier to park, and offers a punchy 1.0L BoosterJet turbo petrol engine at a more affordable entry price.',
   },
   {
     id: 'faq-25',
     category: 'Comparisons',
-    question: 'Which is better: Grand Vitara or Kia Seltos?',
-    answer: 'The Seltos offers sportier looks, stiffer handling, ADAS, and a diesel engine option. The Grand Vitara is superior in city fuel economy (hybrid), ride comfort, and overall cost of ownership.',
+    question: 'Which is better: Grand Vitara or Maruti Suzuki Baleno?',
+    answer: 'The Maruti Suzuki Baleno is a premium hatchback built for budget city commuting, offering excellent features and fuel economy. The Grand Vitara is a flagship C-segment SUV that sits higher, offering a commanding road presence, 210 mm ground clearance (vs 170 mm in Baleno), AllGrip AWD, and an intelligent strong hybrid system.',
   },
   {
     id: 'faq-26',
