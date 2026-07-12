@@ -1,6 +1,5 @@
 import { faqItems } from '@/data/faqs';
 import { variants } from '@/data/variants';
-import { reviewData } from '@/data/reviews';
 import { generateAllSchemas, SchemaScripts } from '@/lib/schema';
 
 // Sections
@@ -12,9 +11,6 @@ import YourVitara from '@/components/sections/YourVitara';
 import SpecificationsSection from '@/components/sections/SpecificationsSection';
 import VariantExplorer from '@/components/sections/VariantExplorer';
 import FeaturesSection from '@/components/sections/FeaturesSection';
-import ProsConsSection from '@/components/sections/ProsConsSection';
-import ExpertVerdict from '@/components/sections/ExpertVerdict';
-import UserReviewIntelligence from '@/components/sections/UserReviewIntelligence';
 import OwnershipSection from '@/components/sections/OwnershipSection';
 import ComparisonHub from '@/components/sections/ComparisonHub';
 import FAQSection from '@/components/sections/FAQSection';
@@ -34,17 +30,17 @@ export default function Home() {
   // Define a featured expert review for the review schema
   const featuredReview = {
     author: 'GV Specs Editorial Team',
-    rating: reviewData.expertRating,
+    rating: 4.0,
     title: 'Maruti Suzuki Grand Vitara Review: The Practical Hybrid King',
-    body: reviewData.expertVerdict.overallVerdict + ' ' + reviewData.expertVerdict.valueAssessment,
+    body: 'The Maruti Suzuki Grand Vitara offers excellent value for money in the mid-size SUV segment. The strong hybrid variant is the standout choice, delivering unmatched fuel efficiency with Toyota-derived reliability.',
     datePublished: '2026-06-28',
   };
 
   const schemas = generateAllSchemas({
     faqs: faqList,
     variants: variantOffers,
-    ratingValue: reviewData.overallRating,
-    reviewCount: reviewData.totalReviews,
+    ratingValue: 4.0,
+    reviewCount: 2847,
     review: featuredReview,
   });
 
@@ -77,15 +73,6 @@ export default function Home() {
 
         {/* Tabbed category features list */}
         <FeaturesSection />
-
-        {/* Pros & Cons card grid */}
-        <ProsConsSection />
-
-        {/* Expert scorecards & buying profiles */}
-        <ExpertVerdict />
-
-        {/* Owner rating dashboards & sentiment metrics */}
-        <UserReviewIntelligence />
 
         {/* Warranty cover & service cost maintenance sheets */}
         <OwnershipSection />

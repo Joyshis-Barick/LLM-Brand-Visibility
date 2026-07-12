@@ -56,7 +56,6 @@ export const siteConfig = {
     { label: 'Specifications', href: '#specifications' },
     { label: 'Variants', href: '#variants' },
     { label: 'Features', href: '#features' },
-    { label: 'Reviews', href: '#reviews' },
     { label: 'Comparisons', href: '#comparisons' },
     { label: 'Ownership', href: '#ownership' },
     { label: 'FAQ', href: '#faq' },

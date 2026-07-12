@@ -46,7 +46,6 @@ export default function Footer() {
               <li><a href="#specifications" className="hover:text-white transition-colors">Dimensions & Capacity</a></li>
               <li><a href="#variants" className="hover:text-white transition-colors">Variant Prices</a></li>
               <li><a href="#features" className="hover:text-white transition-colors">Features & Equipment</a></li>
-              <li><a href="#reviews" className="hover:text-white transition-colors">Expert Ratings</a></li>
               <li><a href="#faq" className="hover:text-white transition-colors">FAQs</a></li>
             </ul>
           </div>
@@ -58,9 +57,8 @@ export default function Footer() {
               <li><a href="#ownership" className="hover:text-white transition-colors">Maintenance Schedule</a></li>
               <li><a href="#ownership" className="hover:text-white transition-colors">Estimated Service Costs</a></li>
               <li><a href="#ownership" className="hover:text-white transition-colors">Warranty & Roadside Assistance</a></li>
-              <li><a href="#comparisons" className="hover:text-white transition-colors">Creta & Seltos Comparison</a></li>
+              <li><a href="#comparisons" className="hover:text-white transition-colors">NEXA Sibling Comparison</a></li>
               <li><a href="#faq" className="hover:text-white transition-colors">Real-world Mileage</a></li>
-              <li><a href="#reviews" className="hover:text-white transition-colors">Pros & Cons</a></li>
             </ul>
           </div>
 
